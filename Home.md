@@ -84,4 +84,4 @@ const { register, handleSubmit, errors, control, reset } = useForm()
 These properties and how they work further explained
 
 Let's take a look at some inputs to see how we configured them using react-hook-form:
- *** CheckoutForm.js *** <Controller fluid id='customer' name="firstname" label='First Name' placeholder='John' control={control} as={Form.Input} rules={{ required: "Please enter Firstname" }} error={errors.firstname && errors.firstname.message} />
+ //*** CheckoutForm.js *** <Controller fluid id='customer' name="firstname" label='First Name' placeholder='John' control={control} as={Form.Input} rules={{ required: "Please enter Firstname" }} error={errors.firstname && errors.firstname.message} />
